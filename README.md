@@ -98,3 +98,21 @@ Cases generally follow this workflow:
 ## Responsible Use
 
 This repository is intended for defensive cybersecurity education and portfolio demonstration. Testing is conducted only on systems that I own or am explicitly authorized to assess. IP addresses, usernames, and activity shown in the cases belong to an isolated lab environment and should not be treated as production indicators of compromise.
+
+## AI Assistance Disclosure
+
+ChatGPT by OpenAI was used as a learning and documentation assistant during the development of this SOC portfolio.
+
+Its assistance included:
+
+- helping structure investigation reports and SOC case documentation
+- reviewing analyst reasoning and highlighting areas requiring stronger evidence
+- helping distinguish confirmed evidence, analyst inference, and unconfirmed hypotheses
+- assisting with MITRE ATT&CK mapping and detection-engineering explanations
+- improving the clarity, formatting, and presentation of Markdown reports
+
+All lab environments, attack simulations, commands, evidence collection, Wazuh investigations, screenshots, log analysis, and final analyst decisions were performed and validated by me.
+
+AI-generated suggestions were reviewed against the underlying Wazuh, Auditd, authentication, and endpoint evidence before being included in the final reports.
+
+The author takes responsibility for the accuracy and conclusions presented in this portfolio.

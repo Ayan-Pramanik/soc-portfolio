@@ -1,4 +1,4 @@
-# SSH Brute-Force Detection & Investigation with Wazuh
+# SOC-001 - SSH Brute-Force Detection & Investigation with Wazuh
 
 ## Overview
 
@@ -226,3 +226,9 @@ They demonstrate what activity occurred, what evidence was contained within the 
 - [SOC Triage](soc-triage.md)
 - [Investigation Walkthrough](investigation.md)
 - [Detection Analysis](detection.md)
+
+---
+
+### AI Assistance
+
+ChatGPT by OpenAI was used to assist with report structure, technical explanation, and editorial review. All investigation steps, evidence collection, analysis, and final conclusions were performed and validated by the author.
